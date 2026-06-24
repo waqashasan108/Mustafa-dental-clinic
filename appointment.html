@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book Appointment - Mustafa Dental Clinic</title>
+    
+    <!-- Google Fonts & FontAwesome -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar scrolled">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">Mustafa <span>Dental</span></a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="appointment.html" class="active">Appointment</a></li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="location.html">Our Location</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <section style="padding-top: 150px;">
+        <div class="container">
+            <h1 class="text-center">Book Your <span class="text-gold">Appointment</span></h1>
+            <p class="text-center" style="color:var(--color-text-muted); margin-bottom: 50px;">Easy online booking — we'll confirm within 2 hours</p>
+            
+            <div class="grid-2">
+                <div class="glass-card">
+                    <form id="appointment-form">
+                        <div class="form-group">
+                            <input type="text" class="form-control" placeholder="Full Name" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="tel" class="form-control" placeholder="Phone Number" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" class="form-control" placeholder="Email Address" required>
+                        </div>
+                        <div class="form-group">
+                            <select class="form-control" required style="background: rgba(255, 255, 255, 0.05); color: #fff;">
+                                <option value="" disabled selected>Select Service</option>
+                                <option value="general">General Dentistry</option>
+                                <option value="cosmetic">Cosmetic Dentistry</option>
+                                <option value="implants">Dental Implants</option>
+                                <option value="orthodontics">Orthodontics (Braces)</option>
+                                <option value="whitening">Teeth Whitening</option>
+                                <option value="dentures">Dentures</option>
+                                <option value="root-canal">Root Canal Treatment</option>
+                                <option value="filling">Teeth Filling</option>
+                            </select>
+                        </div>
+                        <div class="form-group grid-2" style="gap: 20px;">
+                            <input type="date" class="form-control" required>
+                            <select class="form-control" required style="background: rgba(255, 255, 255, 0.05); color: #fff;">
+                                <option value="" disabled selected>Preferred Time</option>
+                                <option value="09:00">09:00 AM</option>
+                                <option value="11:00">11:00 AM</option>
+                                <option value="14:00">02:00 PM</option>
+                                <option value="16:00">04:00 PM</option>
+                                <option value="18:00">06:00 PM</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <textarea class="form-control" placeholder="Additional Message"></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary" style="width: 100%;">Confirm Appointment</button>
+                    </form>
+
+                    <div style="margin-top: 30px; text-align: center; border-top: 1px solid var(--glass-border); padding-top: 20px;">
+                        <p style="margin-bottom: 15px;">Prefer WhatsApp?</p>
+                        <a href="https://wa.me/923145849916" target="_blank" class="btn btn-outline" style="border-color: var(--color-success); color: var(--color-success);">
+                            <i class="fab fa-whatsapp"></i> Book via WhatsApp
+                        </a>
+                    </div>
+                </div>
+
+                <div class="contact-info">
+                    <img src="https://images.unsplash.com/photo-1606811841689-23dfddce3e95?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Clinic" style="border-radius: 16px; margin-bottom: 20px;">
+                    <div class="glass-card">
+                        <h3>Working Hours</h3>
+                        <br>
+                        <p><strong>Mon-Sat:</strong> 9:00 AM - 8:00 PM</p>
+                        <p><strong>Sunday:</strong> 10:00 AM - 4:00 PM</p>
+                        <br>
+                        <p style="color: var(--color-secondary);"><i class="fas fa-ambulance"></i> Emergency: 24/7 Available</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
